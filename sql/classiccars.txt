@@ -1,0 +1,20 @@
+CREATE DATABASE classiccars 
+CHARACTER SET = utf8mb4   
+COLLATE = utf8mb4_unicode_ci;
+
+USE classiccars;
+
+CREATE TABLE Carros (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    veiculo VARCHAR(255),      
+    modelo VARCHAR(100),
+    ano INT,
+    valor DECIMAL(12,2)       
+);
+
+INSERT INTO Carros (veiculo, modelo, ano, valor) VALUES
+('c:/Users/alexa/Downloads/Passat.jpeg', 'Volkswagen Passat TS', 1978, 89990.00),
+('c:/Users/alexa/Downloads/ford_galaxie_500.jpeg', 'Ford Galaxie 500', 1967, 220000.00),
+('c:/Users/alexa/Downloads/Kombi.jpeg', 'Volkswagen Kombi', 1959, 120000.00),
+('c:/Users/alexa/Downloads/Fusca.jpeg', 'Volkswagen Fusca 1200', 2003, 98799.00),
+('c:/Users/alexa/Downloads/Mercedez_benz.jpeg', 'Mercedez benz 240 GD SOFT TOP', 1988, 430000.00);
